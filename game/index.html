@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Sky — an arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070818;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 0 8px;
+  }
+  #game {
+    display: block;
+    width: 960px;
+    height: 640px;
+    max-width: 96vw;
+    max-height: 84vh;
+    border-radius: 12px;
+    box-shadow: 0 0 60px rgba(90, 100, 220, 0.35), 0 8px 30px rgba(0, 0, 0, 0.6);
+    background: #0b1030;
+  }
+  #hint {
+    color: #8f97c9;
+    font-size: 13px;
+    margin-top: 10px;
+    text-align: center;
+    line-height: 1.5;
+  }
+  #hint b { color: #e8ecff; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="640"></canvas>
+<div id="hint">
+  <b>LANTERN SKY</b> — hold <b>↑ / Space</b> to burn and rise, release to sink · <b>← →</b> or mouse to steer ·
+  catch embers for fuel · <b>P</b> pause · <b>R</b> restart
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
